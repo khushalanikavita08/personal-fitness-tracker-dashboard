@@ -114,32 +114,9 @@ A `Calories per Minute` column is auto-calculated at runtime — it's never stor
 
 ## ▶️ Sample Output
 
-```
-Enter Activity Type (Running/Yoga/Cycling/Walking): Running
-Enter Duration in minutes: 30
-Enter Calories Burned: 300
+<img width="900" height="1030" alt="fitness_output_summary" src="https://github.com/user-attachments/assets/a94d6f98-109d-4bf5-8ff4-c8a758186a05" />
 
-Activity logged successfully!
-
---- Fitness Metrics ---
-Total Calories: 2880.0
-Average Calories: 261.82
-Total Duration: 435.0
-Average Duration: 39.55
-Activity Frequency: 11
-
-Activity Grouping (Total Calories per Activity)
-Activity Type
-Cycling     760.0
-Running    1250.0
-Walking     430.0
-Yoga        440.0
-
-===== FITNESS REPORT =====
-Total Activities: 11
-Total Calories: 2880.0
-Average Duration: 39.55
-Activities Logged: Running, Yoga, Cycling, Walking
+ 
 ```
 
 📊 **Charts generated:** Bar Chart • Line Graph • Pie Chart • Correlation Heatmap
