@@ -116,6 +116,9 @@ A `Calories per Minute` column is auto-calculated at runtime — it's never stor
 ## ▶️ Sample Output
 
 <img width="900" height="1030" alt="fitness_output_summary" src="https://github.com/user-attachments/assets/a94d6f98-109d-4bf5-8ff4-c8a758186a05" />
+##**video link**
+
+[watch_video_here](https://drive.google.com/file/d/1Iu3YPNfzemRiQ2bX3Qr8WUVf1W9p_XkY/view?usp=sharing)
 
  
 
