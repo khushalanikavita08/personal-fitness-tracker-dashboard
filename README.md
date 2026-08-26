@@ -28,6 +28,7 @@
 **Personal Fitness Tracker Dashboard** is a Python-based console application that helps fitness enthusiasts **log**, **analyze**, and **visualize** their daily activity data. It combines core programming concepts — control structures, OOP, NumPy, Pandas, and Matplotlib/Seaborn — into one clean, functional tool.
 
 Users can input a new activity (type, duration, calories burned), which gets validated and merged with historical data loaded from a CSV file. The tracker then computes health metrics, filters and groups activities, and generates four different visualizations to reveal trends at a glance.
+<img width="1400" height="630" alt="project_structure_horizontal" src="https://github.com/user-attachments/assets/091ce3a1-56a3-401f-b555-1b2dd3a789f8" />
 
 ---
 
@@ -117,12 +118,10 @@ A `Calories per Minute` column is auto-calculated at runtime — it's never stor
 <img width="900" height="1030" alt="fitness_output_summary" src="https://github.com/user-attachments/assets/a94d6f98-109d-4bf5-8ff4-c8a758186a05" />
 
  
-```
 
 📊 **Charts generated:** Bar Chart • Line Graph • Pie Chart • Correlation Heatmap
 (saved automatically as `.png` files in the project folder)
 
----
 
 ## 🎯 Learning Outcomes
 
